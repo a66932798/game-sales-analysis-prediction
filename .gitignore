@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# 訓練產出的模型檔與中間結果(可透過 train_model.py 重新產生,不進版控)
+models/
+
+# Streamlit 執行期產生的日誌與設定(可能包含本機網路資訊)
+*.log
+.streamlit/
+
+# 作業系統/編輯器
+.DS_Store
+.vscode/
+.idea/
+
+# 虛擬環境
+venv/
+.venv/
+env/
