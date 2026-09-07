@@ -24,6 +24,7 @@
 | **分群**（K=2） | Silhouette Score = 0.545 | 分群結果在未使用標籤的情況下，事後驗證與銷量等級高度一致，區分出「歐美主流大作」與「區域小眾作品」兩種型態 |
 
 ---
+ ![分群 PCA 散佈圖](cluster_pca_scatter.png) ![分群特徵熱圖](cluster_profile_heatmap.png) ![使用行為探索式分析](eda_engagement_behavior.png)
 
 ## 🛠 技術流程
 
